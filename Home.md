@@ -12,3 +12,8 @@
 # [中华人民共和国学科分类与代码国家标准](#中华人民共和国学科分类与代码国家标准)
 - [<a href="https://baike.baidu.com/item/数学/107037#1" rel="nofollow">数学</a>](#数学)
 - [<a href="https://baike.baidu.com/item/哲学/140608#9" rel="nofollow">哲学</a>](#哲学)
+## [剑桥大学计算机科学与技术](https://www.cst.cam.ac.uk/)
+## [清华大学计算机科学与技术培养计划--本科、硕士与博士研究生]
+
+我天，无意中发现了我刚毕业那会的博客园博客给个地址记录一下:)  
+[https://www.cnblogs.com/zhangpeng201211/](https://www.cnblogs.com/zhangpeng201211/)  
